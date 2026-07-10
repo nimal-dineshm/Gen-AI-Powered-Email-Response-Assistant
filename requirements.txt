@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pydantic
+python-dotenv
+google-generativeai
+pandas
+tqdm
+scikit-learn
+rouge-score
+bert-score
+scipy
