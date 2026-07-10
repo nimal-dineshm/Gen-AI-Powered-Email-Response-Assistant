@@ -4,15 +4,19 @@
 
 ### 🌐 Web Application
 
-![Web Light](assets/web-light.png)
+![Web Light]<img width="1527" height="862" alt="image" src="https://github.com/user-attachments/assets/a85171dc-e52c-4279-8032-5c52c6e55bb2" />
 
-![Web Dark](assets/web-dark.png)
+
+![Web Dark]<img width="1578" height="887" alt="image" src="https://github.com/user-attachments/assets/3974f722-65f3-4ba8-a655-dbc4f81146e6" />
+
 
 ### 🧩 Chrome Extension
 
-![Extension Image 1](assets/extension-1.png)
+![Extension Image 1]<img width="1918" height="1018" alt="image" src="https://github.com/user-attachments/assets/2844387e-89cf-4cb0-ac31-dcfe66311a16" />
 
-![Extension Image 2](assets/extension-2.png)
+
+![Extension Image 2]<img width="1918" height="1017" alt="image" src="https://github.com/user-attachments/assets/ba46ac7b-348f-48a9-a3fd-d10a729db88d" />
+
 
 Given an incoming email, this system drafts a suggested reply with an LLM
 (Google Gemini 2.5 Flash), grounds that draft in a dataset of past
