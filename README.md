@@ -1,5 +1,19 @@
 # Email Copilot — AI Email Suggested-Response System
 
+## 📸 Project Preview
+
+### 🌐 Web Application
+
+![Web Light](assets/web-light.png)
+
+![Web Dark](assets/web-dark.png)
+
+### 🧩 Chrome Extension
+
+![Extension Image 1](assets/extension-1.png)
+
+![Extension Image 2](assets/extension-2.png)
+
 Given an incoming email, this system drafts a suggested reply with an LLM
 (Google Gemini 2.5 Flash), grounds that draft in a dataset of past
 email/reply pairs via retrieval, and then **scores the draft** on a
