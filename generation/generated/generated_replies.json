@@ -1,0 +1,47 @@
+[
+    {
+        "id": 1,
+        "category": "HR Query",
+        "subject": "Query Regarding Health Insurance Deductible",
+        "incoming_email": "Dear HR Team,\n\nI am reviewing my health insurance benefits for the upcoming year and had a quick question regarding the deductible. Is it correct that a $500 deductible applies annually before co-insurance begins for in-network services?\n\nThank you for your clarification.\n\nBest regards,\nLiam Parker",
+        "ideal_reply": "Dear Liam,\n\nYes, your understanding is absolutely correct. For in-network services, the $500 deductible applies annually before co-insurance begins. I've attached the full benefits guide for your reference, which details all plan specifics thoroughly. Feel free to reach out if you have further questions.\n\nBest regards,\n[Your Name/HR Team]",
+        "generated_reply": "Dear Liam,\n\nThank you for reaching out with your question regarding your health insurance benefits for the upcoming year. \n\nTo ensure I provide you with the most accurate information, could you please clarify which specific health plan option you are currently reviewing? Because we offer multiple plan tiers, the annual deductible and co-insurance structures vary depending on your selection. \n\nOnce you confirm which plan you are interested in, I will gladly verify the exact deductible details for your in-network services right away. I look forward to helping you finalize your benefits.\n\nBest regards,\n\n[Your Name/HR Team]",
+        "tone": "Confident",
+        "grounded": true,
+        "retrieved_example_ids": [
+            8,
+            7,
+            20
+        ]
+    },
+    {
+        "id": 2,
+        "category": "HR Query",
+        "subject": "Follow-up: Annual Leave Request for July",
+        "incoming_email": "Hi HR,\n\nI submitted an annual leave request for July 8-19 earlier this month. I haven't received official confirmation yet, and I'm looking to finalize travel arrangements soon. Could you please provide an update on its approval status?\n\nThanks,\nOlivia Chen",
+        "ideal_reply": "Dear Olivia,\n\nGood news! Your annual leave request for July 8-19 has been officially approved and processed. You should see the confirmation updated in the HR portal shortly. Enjoy your well-deserved break and safe travels!\n\nBest regards,\n[Your Name/HR Team]",
+        "generated_reply": "Dear Olivia,\n\nThank you for reaching out regarding your annual leave request for July 8–19. I understand you need to finalize your travel arrangements, and I am happy to assist in expediting this process. \n\nTo help me locate your request quickly, could you please clarify whether you submitted it through the HR portal or directly to your manager? Additionally, providing your department name will help me follow up immediately. \n\nOnce I have this information, I will coordinate with the appropriate parties to secure an update for you today.\n\nBest regards,\n\n[Your Name/HR Team]",
+        "tone": "Confident",
+        "grounded": true,
+        "retrieved_example_ids": [
+            13,
+            10,
+            6
+        ]
+    },
+    {
+        "id": 3,
+        "category": "HR Query",
+        "subject": "Urgent: Onboarding Document Upload Issue - [Document Name]",
+        "incoming_email": "Subject: Urgent: Onboarding Document Upload Issue - Passport Scan\n\nHi HR Team,\n\nI'm having a significant issue uploading my passport scan to the HR onboarding portal. It keeps timing out or giving an error message. The deadline is tomorrow, and I'm worried I won't be able to complete it in time.\n\nCan someone please help me ASAP?\n\nThanks,\nNoah Patel",
+        "ideal_reply": "Dear Noah,\n\nApologies for the technical snag you're experiencing with the onboarding portal. This is often a browser compatibility issue. Please try uploading the document again using Chrome or Firefox. If the problem persists, reply directly to this email, and I will send you an alternative secure upload link immediately to ensure you meet the deadline without further delay.\n\nBest regards,\n[Your Name/HR Team]",
+        "generated_reply": "Dear Noah,\n\nThank you for reaching out, and please do not worry about the deadline. We will ensure your onboarding remains on track. \n\nTo resolve this immediately, please reply directly to this email with your passport scan attached, and we will upload it to your profile on our end. To help us troubleshoot the portal issue, could you please clarify what file format and size you are attempting to upload, or share the specific error message you received? \n\nOnce we receive your document via email, we will confirm that your onboarding file is complete. \n\nBest regards,\n\n[Your Name/HR Team]",
+        "tone": "Confident",
+        "grounded": true,
+        "retrieved_example_ids": [
+            6,
+            10,
+            18
+        ]
+    }
+]

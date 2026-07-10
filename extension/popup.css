@@ -1,0 +1,626 @@
+/* Design tokens duplicated from frontend/styles.css -- an installed
+   extension popup can't import a stylesheet served from the FastAPI origin,
+   so the token values are kept in sync here by hand rather than adding
+   build tooling to share one file across two origins. */
+
+:root {
+    --bg: #faf8f4;
+    --surface: #ffffff;
+    --surface-2: #f3efe7;
+    --border: #e4dfd3;
+
+    --text-primary: #1c1b1a;
+    --text-secondary: #6b6459;
+    --text-muted: #928c7f;
+
+    --accent: #1f6f5c;
+    --accent-hover: #17564a;
+    --accent-soft: #e4f1ec;
+    --accent-ink: #ffffff;
+
+    --danger: #c0362c;
+    --danger-soft: #fbeae8;
+    --warning: #b5760a;
+
+    --tier-1: #6fbfa6;
+    --tier-2: #4a9880;
+    --tier-3: #2c7a63;
+    --tier-4: #1b5c4b;
+    --tier-5: #0f3b31;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg: #14181a;
+        --surface: #1b2023;
+        --surface-2: #21272a;
+        --border: #2e3538;
+
+        --text-primary: #f4f1ea;
+        --text-secondary: #9aa3a0;
+        --text-muted: #6f7876;
+
+        --accent: #4fd8b5;
+        --accent-hover: #6de3c6;
+        --accent-soft: rgba(79, 216, 181, 0.14);
+        --accent-ink: #0d1512;
+
+        --danger: #e3766a;
+        --danger-soft: rgba(227, 118, 106, 0.12);
+        --warning: #e3ac4a;
+
+        --tier-1: #3d6e60;
+        --tier-2: #4c8a78;
+        --tier-3: #5aa890;
+        --tier-4: #4fd8b5;
+        --tier-5: #8febd3;
+    }
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    width:430px;
+    background:var(--bg);
+    color:var(--text-primary);
+    font-family:"Inter",sans-serif;
+}
+
+.container{
+    padding:18px;
+}
+
+/* ==========================
+   Header
+========================== */
+
+.header{
+
+    display:flex;
+    align-items:center;
+    gap:14px;
+    margin-bottom:20px;
+
+}
+
+.logo{
+
+    width:44px;
+    height:44px;
+
+    border-radius:12px;
+
+    background:var(--accent);
+    color:var(--accent-ink);
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    font-size:15px;
+    font-weight:700;
+
+}
+
+.header h1{
+
+    font-size:20px;
+    font-weight:700;
+
+}
+
+.header p{
+
+    color:var(--text-secondary);
+    font-size:12.5px;
+
+}
+
+/* ==========================
+   Labels
+========================== */
+
+label{
+
+    display:block;
+
+    margin-top:16px;
+    margin-bottom:8px;
+
+    font-size:13px;
+    font-weight:600;
+
+    color:var(--text-secondary);
+
+}
+
+/* ==========================
+   Inputs
+========================== */
+
+textarea,
+input,
+select{
+
+    width:100%;
+
+    border:1px solid var(--border);
+    outline:none;
+
+    background:var(--surface-2);
+
+    color:var(--text-primary);
+
+    border-radius:10px;
+
+    padding:12px 14px;
+
+    font-size:13.5px;
+    font-family:inherit;
+
+    transition:.2s;
+
+}
+
+textarea{
+
+    resize:none;
+    line-height:1.6;
+
+}
+
+textarea::placeholder,
+input::placeholder{
+
+    color:var(--text-muted);
+
+}
+
+textarea:focus,
+input:focus,
+select:focus{
+
+    border-color:var(--accent);
+    box-shadow:0 0 0 3px var(--accent-soft);
+
+}
+
+/* Heights */
+
+#email{
+
+    height:110px;
+
+}
+
+#instruction{
+
+    height:65px;
+
+}
+
+#reply{
+
+    height:150px;
+
+}
+
+/* ==========================
+   Select
+========================== */
+
+select{
+
+    cursor:pointer;
+
+    appearance:none;
+    -webkit-appearance:none;
+    -moz-appearance:none;
+
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' fill='%236b6459' viewBox='0 0 16 16'%3E%3Cpath d='M1.5 5.5l6 6 6-6'/%3E%3C/svg%3E");
+
+    background-repeat:no-repeat;
+
+    background-position:right 16px center;
+
+    padding-right:42px;
+
+}
+
+/* ==========================
+   API Header
+========================== */
+
+.api-header{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    margin-top:16px;
+    margin-bottom:8px;
+
+}
+
+#getKey{
+
+    text-decoration:none;
+
+    color:var(--accent);
+
+    font-size:12.5px;
+    font-weight:600;
+
+}
+
+#getKey:hover{
+
+    color:var(--accent-hover);
+
+}
+
+/* ==========================
+   Password
+========================== */
+
+.password-container{
+
+    position:relative;
+
+}
+
+.password-container input{
+
+    padding-right:50px;
+
+}
+
+.icon-btn{
+
+    position:absolute;
+
+    right:14px;
+    top:50%;
+
+    transform:translateY(-50%);
+
+    width:32px;
+    height:32px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    background:none;
+    border:none;
+
+    cursor:pointer;
+
+    color:var(--text-secondary);
+
+    border-radius:8px;
+
+    transition:.2s;
+
+}
+
+.icon-btn:hover{
+
+    color:var(--text-primary);
+    background:var(--border);
+
+}
+
+.icon-btn svg{
+
+    width:16px;
+    height:16px;
+
+}
+
+/* ==========================
+   Buttons
+========================== */
+
+button{
+
+    border:none;
+    cursor:pointer;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:8px;
+
+    transition:.2s;
+    font-family:inherit;
+
+}
+
+button svg{
+    flex-shrink:0;
+}
+
+#saveKey{
+
+    width:100%;
+
+    margin-top:12px;
+    margin-bottom:18px;
+
+    padding:11px;
+
+    border-radius:10px;
+
+    background:var(--surface-2);
+    border:1px solid var(--border);
+
+    color:var(--text-primary);
+
+    font-size:13.5px;
+    font-weight:600;
+
+}
+
+#saveKey:hover{
+
+    background:var(--border);
+
+}
+
+#generateBtn{
+
+    width:100%;
+
+    margin-top:18px;
+
+    padding:13px;
+
+    border-radius:10px;
+
+    background:var(--accent);
+
+    color:var(--accent-ink);
+
+    font-size:14.5px;
+    font-weight:600;
+
+}
+
+#generateBtn:hover{
+
+    background:var(--accent-hover);
+
+}
+
+#generateBtn:disabled{
+
+    opacity:.7;
+    cursor:not-allowed;
+
+}
+
+/* ==========================
+   Divider
+========================== */
+
+.divider{
+
+    margin:22px 0;
+
+    border-top:1px solid var(--border);
+
+}
+
+/* ==========================
+   Reply
+========================== */
+
+.replyHeader{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:12px;
+
+}
+
+.replyHeader h2{
+
+    font-size:16px;
+
+    font-weight:700;
+
+}
+
+#copyBtn{
+
+    background:var(--surface-2);
+    border:1px solid var(--border);
+
+    color:var(--text-primary);
+
+    padding:8px 13px;
+
+    border-radius:8px;
+
+    font-size:12.5px;
+
+}
+
+#copyBtn:hover{
+
+    background:var(--border);
+
+}
+
+/* ==========================
+   Evaluation panel
+========================== */
+
+.eval-panel{
+
+    margin-top:16px;
+    padding-top:16px;
+
+    border-top:1px solid var(--border);
+
+}
+
+.eval-header{
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+
+    margin-bottom:10px;
+
+}
+
+.eval-header span.eval-title{
+
+    font-size:12px;
+    font-weight:700;
+    text-transform:uppercase;
+    letter-spacing:.04em;
+    color:var(--text-secondary);
+
+}
+
+.score-pill{
+
+    display:inline-flex;
+    align-items:baseline;
+    gap:5px;
+
+    padding:4px 11px;
+
+    border-radius:999px;
+
+    font-size:12.5px;
+    font-weight:700;
+
+    color:#fff;
+
+}
+
+.tier-1{ background:var(--tier-1); }
+.tier-2{ background:var(--tier-2); }
+.tier-3{ background:var(--tier-3); }
+.tier-4{ background:var(--tier-4); }
+.tier-5{ background:var(--tier-5); }
+
+.subscore-line{
+
+    font-size:12px;
+    color:var(--text-secondary);
+    margin-bottom:3px;
+
+}
+
+.subscore-line b{
+    color:var(--text-primary);
+}
+
+.reasoning-callout{
+
+    margin-top:10px;
+
+    background:var(--surface-2);
+    border-left:3px solid var(--accent);
+    border-radius:0 8px 8px 0;
+
+    padding:10px 12px;
+
+    font-size:12.5px;
+    color:var(--text-secondary);
+
+}
+
+.grounded-line{
+
+    margin-top:10px;
+
+    font-size:12px;
+    color:var(--text-muted);
+    font-style:italic;
+
+}
+
+/* ==========================
+   Toast Notification
+========================== */
+
+.toast{
+
+    position:fixed;
+
+    left:50%;
+
+    bottom:18px;
+
+    transform:translateX(-50%) translateY(20px);
+
+    background:var(--surface);
+
+    color:var(--text-primary);
+
+    padding:12px 18px;
+
+    border-radius:12px;
+
+    font-size:13px;
+
+    font-weight:500;
+
+    box-shadow:0 12px 35px rgba(0,0,0,.18);
+
+    opacity:0;
+
+    pointer-events:none;
+
+    transition:.35s ease;
+
+    z-index:9999;
+
+    border:1px solid var(--border);
+
+    min-width:220px;
+
+    text-align:center;
+
+}
+
+.toast.show{
+
+    opacity:1;
+
+    transform:translateX(-50%) translateY(0);
+
+}
+
+.toast.success{
+
+    border-left:4px solid var(--accent);
+
+}
+
+.toast.error{
+
+    border-left:4px solid var(--danger);
+
+}
+
+.toast.info{
+
+    border-left:4px solid var(--accent);
+
+}
