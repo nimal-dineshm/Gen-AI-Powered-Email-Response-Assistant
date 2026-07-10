@@ -43,5 +43,35 @@
             10,
             18
         ]
+    },
+    {
+        "id": 4,
+        "category": "HR Query",
+        "subject": "Inquiry About Professional Development Programs",
+        "incoming_email": "Hello HR Team,\n\nI'm keen to further develop my skills in project management and leadership. I was wondering what professional development programs or training courses Synergy Corp offers internally or externally that employees can access? Any information on how to apply or available resources would be greatly appreciated.\n\nThank you,\nIsabella Garcia",
+        "ideal_reply": "Dear Isabella,\n\nExcellent initiative! We have a robust professional development framework designed to support employee growth. I recommend exploring our 'SkillUp' platform, accessible via the HR portal. It lists all upcoming workshops and certifications, including the 'Leadership Essentials' course starting next month. Feel free to browse, and we can discuss suitable options further at your convenience.\n\nBest regards,\n[Your Name/HR Team]",
+        "generated_reply": "Dear Isabella,\n\nThank you for reaching out. At Synergy Corp, we are fully equipped to support your professional growth in project management and leadership. We offer a robust suite of both internal training modules and external development opportunities tailored to these exact tracks. \n\nTo ensure I provide you with the most relevant programs and the precise application steps, could you clarify if you are looking for immediate certifications or long-term leadership pathways? Once I have these details, I will send over the exact resources and guidelines. \n\nLet's schedule a brief call next week to discuss your goals. I am available on Tuesday at 10 AM or Thursday at 2 PM. \n\nRegards,\n\n[HR Representative Name]\nHR Department",
+        "tone": "Confident",
+        "grounded": true,
+        "retrieved_example_ids": [
+            19,
+            18,
+            57
+        ]
+    },
+    {
+        "id": 5,
+        "category": "HR Query",
+        "subject": "Payroll Discrepancy - Pay Period May 1-15",
+        "incoming_email": "To Whom It May Concern,\n\nI'm writing to report a discrepancy in my recent paycheck for the period of May 1st to May 15th. My total hours worked appear to be incorrect, resulting in an underpayment. I have attached my timesheet for your review.\n\nPlease investigate this matter urgently.\n\nSincerely,\nJames Rodriguez",
+        "ideal_reply": "Dear James,\n\nThank you for bringing this to our attention. I've already initiated a comprehensive review of your paystub for the period of May 1st to May 15th, comparing it against your submitted timesheet. Please expect a detailed update and full resolution within 24 business hours. Rest assured, any discrepancy will be corrected promptly.\n\nBest regards,\n[Your Name/HR Team]",
+        "generated_reply": "Dear James Rodriguez,\n\nThank you for bringing this discrepancy to our attention and providing your timesheet. We take payroll accuracy very seriously and are committed to resolving this issue promptly. \n\nOur payroll department is currently reviewing your hours for the May 1st to May 15th pay period against our internal records. To help us expedite this process, could you please clarify the exact number of hours you believe were omitted from your paycheck?\n\nOnce we verify the discrepancy, we will process any necessary adjustments immediately. We expect to have an update for you by tomorrow.\n\nSincerely,\n\n[Your Name]  \nPayroll Department",
+        "tone": "Confident",
+        "grounded": true,
+        "retrieved_example_ids": [
+            92,
+            86,
+            61
+        ]
     }
 ]
